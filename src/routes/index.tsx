@@ -21,7 +21,7 @@ const DPS: DP[] = [
   {
     title: "DECISION POINT 1 — An Employee Raises a Concern",
     paras: [
-      "It is 9:15 a.m. [INVENTED]. Elena, a woman in her thirties and a school employee [INVENTED job role], approaches Melida privately and explains that a coworker's repeated comments have made her uncomfortable. Elena is unsure whether the comments qualify as harassment and asks Melida not to share her name because she is concerned about how the coworker might react.",
+      "It is 9:15 a.m. Elena, a woman in her thirties and a school employee, approaches Melida privately and explains that a coworker's repeated comments have made her uncomfortable. Elena is unsure whether the comments qualify as harassment and asks Melida not to share her name because she is concerned about how the coworker might react.",
       "Melida must decide how to respond to Elena's concern while considering the school's harassment and anti-retaliation policies.",
     ],
     options: [
@@ -33,8 +33,8 @@ const DPS: DP[] = [
   {
     title: "DECISION POINT 2 — The Concern Requires Further Attention",
     paras: [
-      "Later that day [INVENTED], Melida reviews the information Elena provided. The concern involves comments from another employee, but Melida has not established the context or whether the behavior violates school policy.",
-      "Daniel, a man in his forties and a school employee [INVENTED job role], is the coworker Elena mentioned. He has not yet had an opportunity to explain his understanding of the interactions.",
+      "Later that day, Melida reviews the information Elena provided. The concern involves comments from another employee, but Melida has not established the context or whether the behavior violates school policy.",
+      "Daniel, a man in his forties and a school employee, is the coworker Elena mentioned. He has not yet had an opportunity to explain his understanding of the interactions.",
       "Melida must decide how to proceed while considering Elena's privacy, Daniel's opportunity to respond, and the school's anti-retaliation expectations.",
     ],
     options: [
@@ -75,9 +75,9 @@ function Index() {
       <p>The scenario takes place at Doctors Charter School of Miami Shores, where Melida is serving as Executive Director. The available information does not describe her office, its equipment, or the clothing employees wear.</p>
       <p>For visualization, the following details are proposed rather than verified:</p>
       <List items={[
-        "[INVENTED] A private administrative office with a desk, two chairs, a computer, and a closed door.",
-        "[INVENTED] Melida and an employee are seated across from each other, wearing business-casual clothing.",
-        "[INVENTED] The office is quiet enough for a conversation without others overhearing.",
+        "A private administrative office with a desk, two chairs, a computer, and a closed door.",
+        "Melida and an employee are seated across from each other, wearing business-casual clothing.",
+        "The office is quiet enough for a conversation without others overhearing.",
       ]} />
       <h3 className="text-xl font-semibold text-primary">SETTING QUESTIONS</h3>
       <List items={[
