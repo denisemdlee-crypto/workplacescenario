@@ -105,8 +105,8 @@ function Index() {
       ) : (
         <>
           <div className="rounded-md border-l-4 border-primary bg-muted p-4">
-            <p className="font-semibold text-primary">{dp.options[choice].label}</p>
-            <p>{dp.options[choice].text}</p>
+            <p className="font-semibold text-primary">{dp.options[choice]?.label}</p>
+            <p>{dp.options[choice]?.text}</p>
           </div>
           <div><Btn onClick={() => { setChoice(null); setStep(step + 1); }}>Continue</Btn></div>
         </>
