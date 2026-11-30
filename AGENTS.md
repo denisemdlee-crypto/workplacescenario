@@ -32,3 +32,4 @@ use the editor.
 ## Scenario architecture
 - Keep narrative and path feedback in `src/lib/scenario.json` and navigation in the pure `scenarioReducer`; this gives documentation, UI, and exhaustive path tests a shared source of truth.
 - Keep client-verification questions in development documentation, not learner screens; provisional policy caveats remain visible to learners to prevent unsupported procedural claims.
+- Derive character portraits from scenario state in a separate presentation mapping and reference CDN asset pointers; images must not alter narrative data or navigation.

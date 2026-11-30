@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useReducer, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { choiceIds, getEnding, getFirst, initialState, scenario, scenarioReducer, type ChoiceId } from "@/lib/scenario";
+import { getPortraitId, portraits } from "@/lib/scenario-portraits";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -36,11 +37,14 @@ function Index() {
   const consequence = state.phase === "first-consequence" ? first : state.phase === "second-consequence" ? ending : null;
   const heading = state.phase === "opening" ? scenario.title : state.phase === "debrief" ? "DEBRIEF" : isFirst ? scenario.firstTitle : scenario.secondTitle;
   const nextButton = <Button className="h-auto whitespace-normal px-6 py-3 text-lg" onClick={() => dispatch({ type: "continue" })}>Continue</Button>;
+  const portraitId = getPortraitId(state);
+  const portrait = portraitId ? portraits[portraitId] : null;
 
   return (
     <main className="min-h-screen bg-background px-5 py-12 sm:py-20">
       <div className="mx-auto max-w-2xl space-y-6 break-words text-lg leading-relaxed text-foreground">
         <h1 ref={headingRef} tabIndex={-1} className={`${state.phase === "opening" ? "text-3xl" : "text-2xl"} font-semibold text-primary focus:outline-none`}>{heading}</h1>
+        {portrait && <img src={portrait.src} alt={portrait.alt} width={1152} height={768} className="mx-auto aspect-[3/2] w-full max-w-sm rounded-md object-contain" />}
         {state.phase === "opening" ? (
           <>
             <div className="space-y-1">

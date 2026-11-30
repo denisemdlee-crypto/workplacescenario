@@ -4,3 +4,5 @@
 - [x] Test all nine paths, navigation, restart, and mobile layout.
 - [x] Deliver full updated scenario, map, alignment, verification list, and test results.
 - [x] Align policy guidance with supplied sections 3.2.1–3.2.5; correct the training reference.
+- [ ] Add the uploaded portraits using the approved placement plan without changing scenario content.
+- [ ] Verify portrait selection, loading, responsive layout, and all nine existing branches.
