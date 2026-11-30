@@ -1,0 +1,160 @@
+{
+  "title": "Workplace Scenario: Harassment Concern — Confidentiality vs. Accountability",
+  "organization": "Doctors Charter School of Miami Shores",
+  "decisionMaker": "Melida Matos, Executive Director",
+  "learningFocus": "Understanding workplace harassment concerns and deciding how to handle them effectively.",
+  "policyBasis": "Section 3.2.5 requires harassment-policy training in new employee orientation. Sections 3.2.1–3.2.3 address anti-retaliation, reporting and investigation, and responsive action. The scenario does not assume that harassment has occurred.",
+  "setting": "The scenario takes place at Doctors Charter School of Miami Shores, where Melida is serving as Executive Director.",
+  "notice": "This is a hypothetical learning scenario. Outcomes are provisional learning judgments, not findings of harassment or statements of the school's required procedure.",
+  "firstTitle": "DECISION POINT 1 — An Employee Raises a Concern",
+  "firstParas": [
+    "It is 9:15 a.m. Elena, a woman in her thirties and a school employee, approaches Melida privately and explains that a coworker's repeated comments have made her uncomfortable. Elena is unsure whether the comments qualify as harassment and asks Melida not to share her name because she is concerned about how the coworker might react.",
+    "Melida must decide how to respond to Elena's concern while considering the school's harassment and anti-retaliation policies."
+  ],
+  "first": [
+    {
+      "id": "A",
+      "text": "Keep Elena's concern between the two of you for now, promise not to use her name, and arrange a private follow-up.",
+      "consequence": "Elena initially feels reassured and agrees to a follow-up. You discuss her concern but do not make a record or start a complaint investigation. During the follow-up, she describes another comment and asks whether your promise means no one else will ever hear about it. The promise now makes it harder to explain why some information may need to be shared. Daniel has not been contacted, and no review has begun.",
+      "strength": "You listened privately and made time for Elena to speak again.",
+      "improvement": "An absolute privacy promise can restrict responsible follow-through. Clarify its limits, record the concern, and follow through on the complaint procedure."
+    },
+    {
+      "id": "B",
+      "text": "Record Elena's account, explain that privacy has limits, and discuss her retaliation concerns before seeking guidance on next steps.",
+      "consequence": "Elena is uneasy about possible disclosure, but your explanation helps her understand why you cannot promise secrecy. She provides examples, and you record her account without concluding that harassment occurred. She asks to be told what may be shared. You have not contacted Daniel or started the investigation yet; those steps still need attention.",
+      "strength": "You recorded the concern without reaching a conclusion, explained confidentiality limits, and invited Elena to discuss retaliation concerns.",
+      "improvement": "Documentation alone does not address the concern. Use the Executive Director or Personnel Chair complaint procedure and agree on clear communication about next steps."
+    },
+    {
+      "id": "C",
+      "text": "Email the concern with Elena's name to several administrators, asking who can help and requesting that the information remain private.",
+      "consequence": "You send Elena's account to several administrators without first establishing who needs it. One asks who is responsible for following up; no one has accepted that responsibility. When you tell Elena about the email, she becomes less willing to provide details and worries that Daniel could hear about it informally. Daniel has not been contacted. Your request for privacy cannot undo the wider disclosure.",
+      "strength": "You recognized that the concern needed attention and tried to obtain help.",
+      "improvement": "A broad email shares sensitive information before responsibility and need-to-know access are clear. Explain the disclosure to Elena and narrow further communication within a discreet investigation."
+    }
+  ],
+  "secondTitle": "DECISION POINT 2 — The Concern Requires Further Attention",
+  "paths": {
+    "A": {
+      "paras": [
+        "At the private follow-up you arranged, Elena adds another example. You have promised not to use her name, but have not documented the concern or started a complaint investigation. She wants to know whether the promise still holds.",
+        "Daniel, a man in his forties and a school employee, is the coworker Elena mentioned. He has not yet had an opportunity to explain his understanding of the interactions. No policy violation has been established.",
+        "You must decide whether to correct the confidentiality promise and use the complaint procedure or continue handling it informally."
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain the limits of your promise, record Elena's account, and begin the complaint process with only necessary information, involving the Personnel Chair as appropriate.",
+          "consequence": "Elena is disappointed that the promise cannot stand, but your direct explanation gives her a clearer basis for deciding what to share. You record the account for the separate complaint investigation record and move it into a discreet, thorough investigation without circulating unnecessary personal details. Daniel's perspective still needs to be heard without assuming a violation. The earlier delay and broken assurance still require attention.",
+          "strength": "You corrected the secrecy promise, documented the concern, and sought guidance without assuming guilt.",
+          "improvement": "Acknowledge how the original promise affected trust. Explain next steps and check for retaliation concerns rather than treating the correction as a complete repair.",
+          "category": "Partially effective approach",
+          "ending": "You recovered a route toward responsible review, but the earlier promise and delay have left Elena uncertain. Trust may improve through consistent communication; the underlying concern remains unresolved.",
+          "policyAlignment": "Correcting the secrecy promise and beginning a discreet investigation supports 3.2.2–3.2.3; the initial deferral and absolute promise were inconsistent with prompt handling and qualified confidentiality."
+        },
+        {
+          "id": "B",
+          "text": "Ask Elena to address the comments directly with Daniel first, and keep the concern informal unless she returns with further concerns.",
+          "consequence": "Elena becomes hesitant because she fears Daniel's reaction. She leaves without agreeing to speak with him and provides no further examples. You still have no record or follow-through on the complaint procedure, and Daniel has no structured opportunity to respond. The burden has shifted to Elena while the concern remains unaddressed.",
+          "strength": "You sought a way to address the behavior without widening disclosure.",
+          "improvement": "Do not make Elena's willingness to confront Daniel the condition for attention. Revisit the privacy promise, document the concern, and use the Executive Director or Personnel Chair complaint procedure.",
+          "category": "Ineffective approach",
+          "ending": "The secrecy promise is followed by a response that relies on Elena taking action she is uncomfortable with. Limited disclosure has not translated into accountable follow-through, and her willingness to engage has decreased.",
+          "policyAlignment": "Section 3.2.2 permits advising the person that conduct is unwelcome, but does not make confrontation a prerequisite to the complaint process. Requiring Elena to do so while leaving her concern informal misses that procedure."
+        },
+        {
+          "id": "C",
+          "text": "Keep the confidentiality promise and wait for more information before recording the concern or involving anyone else.",
+          "consequence": "Elena remains unsure what would trigger action and stops offering additional details for now. No record or review has begun. Daniel has not been heard, and waiting for more information does not establish whether the reported conduct occurred or violates policy. The privacy promise continues to constrain your response.",
+          "strength": "You avoided premature conclusions and additional disclosure.",
+          "improvement": "Avoid an open-ended wait that depends on Elena producing more evidence. Clarify confidentiality limits, record what is already known, and use the school's complaint procedure promptly.",
+          "category": "Ineffective approach",
+          "ending": "Privacy is preserved in the short term, but repeated deferral leaves the concern without a clear next step. Accountability and employee trust are weakened, and neither employee has a fair review process underway.",
+          "policyAlignment": "Section 3.2.2 strongly urges prompt reporting and provides for investigation of complaints; 3.2.3 calls for swift, qualified-confidential handling. Open-ended deferral and absolute secrecy do not support those expectations."
+        }
+      ]
+    },
+    "B": {
+      "paras": [
+        "You have recorded Elena's examples, explained confidentiality limits, and discussed her fear of retaliation. She wants to know what information might be shared. You have not yet consulted anyone or contacted Daniel.",
+        "Daniel, a man in his forties and a school employee, is the coworker Elena mentioned. He has not yet had an opportunity to explain his understanding of the interactions. No policy violation has been established.",
+        "You must decide how to build on the initial record while considering Elena's trust, appropriate responsibility, and Daniel's opportunity to respond."
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Meet privately with Daniel to hear his perspective now, sharing only what he needs to understand the concern and avoiding conclusions.",
+          "consequence": "Daniel offers a different understanding of the interactions, which you add to the record rather than treating as a finding. Elena learns that a conversation occurred and wishes she had known what would be shared beforehand. You now have two accounts, but have not established how the private conversation fits into a discreet, thorough investigation or how the complaint record will be maintained separately.",
+          "strength": "You invited Daniel's perspective, limited disclosure, and kept competing accounts separate from conclusions.",
+          "improvement": "Coordinate further conversations within a discreet, thorough investigation and communicate intended disclosure to Elena. An informal conversation is not a completed investigation.",
+          "category": "Partially effective approach",
+          "ending": "Careful initial listening is followed by an effort to hear both sides. Fairness receives attention, but unclear responsibility and an unexpected disclosure leave communication and procedural gaps.",
+          "policyAlignment": "The initial record and qualified privacy explanation support 3.2.3. Hearing Daniel's account can support thorough review under 3.2.2, but an isolated conversation without a coordinated investigation and separate record is incomplete."
+        },
+        {
+          "id": "B",
+          "text": "Keep the account on file and check in with Elena later, postponing further consultation unless another incident is reported.",
+          "consequence": "Elena appreciates the record but does not understand why action now depends on a new incident. She remains concerned about contact with Daniel. There is no agreed review step or follow-through on the complaint procedure, and Daniel has not had an opportunity to respond. The record preserves information but does not resolve the concern.",
+          "strength": "You preserved Elena's account and kept a channel open for further communication.",
+          "improvement": "Do not let a record substitute for follow-through or require another incident before considering the concern. Use the complaint procedure and discuss what Elena can do if retaliation concerns arise.",
+          "category": "Partially effective approach",
+          "ending": "A sound first conversation creates a useful record, but the second choice stalls progress. Privacy and initial trust are supported while accountability and a fair opportunity to respond remain incomplete.",
+          "policyAlignment": "Recording the concern and discussing retaliation support 3.2.1 and 3.2.3. Waiting for a new incident instead of investigating the complaint does not follow the discreet, thorough investigation described in 3.2.2."
+        },
+        {
+          "id": "C",
+          "text": "Move the complaint into a discreet, thorough investigation, limit what you share, and update Elena about next steps and retaliation concerns.",
+          "consequence": "You move the complaint into a discreet, thorough investigation and retain its record separately from personnel files, without treating Elena's account as a finding. You explain the limited information shared and ask about new retaliation concerns. Daniel's account is to be heard as part of the review. Neither an investigation outcome nor disciplinary action is assumed.",
+          "strength": "You connected a careful initial record to a discreet investigation, transparent communication, and attention to retaliation and fairness.",
+          "improvement": "Follow the supplied complaint procedure and confirm any additional implementation details, maintain necessary information boundaries, and follow through on updates. A promising approach does not establish that the concern is resolved.",
+          "category": "Effective approach",
+          "ending": "Your two choices create a coherent starting point for responsible review: a neutral record, realistic privacy expectations, limited disclosure, and attention to both employees. The concern remains open pending the applicable process.",
+          "policyAlignment": "The combined choices support retaliation protection (3.2.1), discreet and thorough investigation (3.2.2), and qualified confidentiality and a separate complaint investigation record (3.2.3). This is alignment with the supplied text, not confirmation that every implementation step has been verified."
+        }
+      ]
+    },
+    "C": {
+      "paras": [
+        "Your email has already shared Elena's name and account with several administrators. A recipient asks who should follow up, but responsibility is still unclear. Elena knows about the email and is now reluctant to add details.",
+        "Daniel, a man in his forties and a school employee, is the coworker Elena mentioned. He has not yet had an opportunity to explain his understanding of the interactions. No policy violation has been established.",
+        "You must address the existing disclosure and decide how to move forward without assuming that the email itself started a review."
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Include Daniel in the existing email thread so that he can respond to the concern in front of the same administrators.",
+          "consequence": "Daniel can see the account and recipients and gives an initial response, but the group thread exposes both employees' perspectives more widely. Elena becomes less willing to participate. Responsibility is still unclear, and the email exchange does not establish the facts or provide a controlled review. The original confidentiality problem has expanded.",
+          "strength": "You recognized that Daniel should have an opportunity to give his perspective.",
+          "improvement": "An opportunity to respond should not require a broad group exchange. Stop expanding disclosure and coordinate a discreet, thorough investigation through the Executive Director or Personnel Chair.",
+          "category": "Ineffective approach",
+          "ending": "The second choice extends the first disclosure problem. A chance to respond is offered, but the uncontrolled audience undermines privacy, trust, and a clear process for assessing conflicting accounts.",
+          "policyAlignment": "A broadly shared thread conflicts with handling the complaint as confidentially as circumstances permit (3.2.3). A group reply is not a substitute for the discreet, thorough investigation described in 3.2.2; retaliation protections in 3.2.1 remain relevant."
+        },
+        {
+          "id": "B",
+          "text": "Acknowledge the disclosure to Elena, ask recipients to avoid further circulation, and coordinate a discreet complaint review with the Personnel Chair.",
+          "consequence": "Elena remains concerned but appreciates that you acknowledge what happened rather than promise it can be reversed. You ask recipients not to circulate the account further and coordinate a discreet, thorough investigation with the Personnel Chair rather than leave the complaint with the group. You discuss Elena's retaliation concerns and the need for Daniel to respond through an appropriate process. Earlier recipients still know the information; containment is not guaranteed.",
+          "strength": "You acknowledged the disclosure, tried to limit further circulation, and redirected attention to responsibility, employee protection, and fairness.",
+          "improvement": "Do not imply the email can be recalled from everyone's knowledge. Continue transparent updates and verify how the school handles confidentiality concerns.",
+          "category": "Partially effective approach",
+          "ending": "Your second choice contains some risks and creates a clearer direction, but it cannot undo the first choice's broad disclosure. Trust needs repair even as an discreet investigation gets underway.",
+          "policyAlignment": "Containing disclosure and coordinating investigation with the Personnel Chair support 3.2.2–3.2.3; discussing retaliation supports 3.2.1. The earlier unnecessary disclosure remains a confidentiality concern that the later response cannot erase."
+        },
+        {
+          "id": "C",
+          "text": "Wait for an administrator to take the lead, keeping the email as the record and avoiding additional conversations for now.",
+          "consequence": "No recipient confirms responsibility. Elena receives no further explanation and remains unsure who knows or what will happen. Daniel has not been contacted through a clear process. Waiting avoids another immediate disclosure but leaves both the existing privacy risk and the unaddressed concern without an owner.",
+          "strength": "You avoided circulating more details or reaching a premature conclusion.",
+          "improvement": "Do not assume that sending an email transfers responsibility. Act through the Executive Director or Personnel Chair complaint procedure, acknowledge the disclosure to Elena, and address her retaliation concerns.",
+          "category": "Ineffective approach",
+          "ending": "Broad disclosure is followed by unconfirmed delegation. The concern is neither contained nor clearly assigned, increasing uncertainty and reducing trust without creating an accountable response.",
+          "policyAlignment": "Neither a broadly circulated email nor waiting for someone else to act ensures discreet, thorough investigation under 3.2.2. Qualified confidentiality and swift handling under 3.2.3, and retaliation protection under 3.2.1, still need active attention."
+        }
+      ]
+    }
+  },
+  "policyFeedback": "The supplied policy prohibits retaliation against people who report discrimination or harassment or participate in an investigation (3.2.1). Complaints go to the Executive Director or Personnel Chair and are to be discreetly and thoroughly investigated (3.2.2). Concerns should be reported promptly; no fixed reporting period is established. Complaints are handled swiftly and as confidentially as circumstances permit, with a separate complaint investigation record (3.2.3). Section 3.2.5 requires harassment-policy training in new employee orientation. The outcome category is a provisional learning judgment, not an investigation finding.",
+  "application": "Within your own role, bring concerns to the Executive Director or Personnel Chair rather than assuming that you must investigate them yourself. Explain that the policy calls for confidentiality as circumstances permit, not absolute secrecy. Report retaliation concerns and do not require a colleague to confront the person involved before using the complaint procedure. Follow the school's actual process without equating a report with a finding.",
+  "reflection": "If a colleague asked you to keep a concern secret, what would you say about confidentiality, and how would you identify the next step within your own role?"
+}

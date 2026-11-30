@@ -1,0 +1,6 @@
+# Scenario improvements
+- [x] Add retained decisions, adapted second decisions, consequences, and combined-path feedback.
+- [x] Separate development questions; preserve appearance and role; flag policy and audience gaps.
+- [x] Test all nine paths, navigation, restart, and mobile layout.
+- [x] Deliver full updated scenario, map, alignment, verification list, and test results.
+- [x] Align policy guidance with supplied sections 3.2.1–3.2.5; correct the training reference.
