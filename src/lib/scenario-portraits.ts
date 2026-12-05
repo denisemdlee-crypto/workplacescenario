@@ -1,6 +1,6 @@
-import concerned from "@/assets/elena-concerned-questioning.png.asset.json";
-import receptive from "@/assets/elena-cautiously-receptive.png.asset.json";
-import guarded from "@/assets/elena-guarded-withdrawn.png.asset.json";
+import concerned from "@/assets/elena-concerned-consistent.png.asset.json";
+import receptive from "@/assets/elena-attentive-consistent.png.asset.json";
+import guarded from "@/assets/elena-guarded-consistent.png.asset.json";
 import daniel from "@/assets/daniel-neutral-explaining.png.asset.json";
 import type { ChoiceId, ScenarioState } from "./scenario";
 

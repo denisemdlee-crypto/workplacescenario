@@ -89,7 +89,7 @@ function Index() {
               </>
             ) : (
               <>
-                <p className="font-semibold">What should Melida do next?</p>
+                <p className="font-semibold">What should you do next?</p>
                 <div className="flex flex-col gap-3">
                   {choiceIds.map((id: ChoiceId) => {
                     const option = isFirst ? getFirst(id) : path?.options.find((item) => item.id === id);

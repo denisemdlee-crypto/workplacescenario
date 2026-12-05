@@ -6,3 +6,5 @@
 - [x] Align policy guidance with supplied sections 3.2.1–3.2.5; correct the training reference.
 - [x] Add the uploaded portraits using the approved placement plan without changing scenario content.
 - [x] Verify portrait selection, loading, responsive layout, and all nine existing branches.
+- [x] Replace Elena's three portraits and address the learner as you without changing choices or outcomes.
+- [x] Verify replacement portraits and all branches on desktop and mobile.
