@@ -8,3 +8,6 @@
 - [x] Verify portrait selection, loading, responsive layout, and all nine existing branches.
 - [x] Replace Elena's three portraits and address the learner as you without changing choices or outcomes.
 - [x] Verify replacement portraits and all branches on desktop and mobile.
+
+- [x] Add a third decision with Daniel’s account and conclusions reflecting all three decisions.
+- [x] Verify all 27 paths, portraits, restart, and mobile readability.

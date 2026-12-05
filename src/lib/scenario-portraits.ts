@@ -19,6 +19,7 @@ const secondPortraits: Record<ChoiceId, Record<ChoiceId, PortraitId | null>> = {
 };
 
 export function getPortraitId(state: ScenarioState): PortraitId | null {
+  if (state.phase === "third" || state.phase === "third-consequence") return "daniel";
   if (state.phase === "first") return "concerned";
   if ((state.phase === "first-consequence" || state.phase === "second") && state.first) return firstPortraits[state.first];
   if (state.phase === "second-consequence" && state.first && state.second) return secondPortraits[state.first][state.second];

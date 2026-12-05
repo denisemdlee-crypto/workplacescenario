@@ -156,5 +156,250 @@
   },
   "policyFeedback": "The supplied policy prohibits retaliation against people who report discrimination or harassment or participate in an investigation (3.2.1). Complaints go to the Executive Director and are to be discreetly and thoroughly investigated (3.2.2). Concerns should be reported promptly; no fixed reporting period is established. Complaints are handled swiftly and as confidentially as circumstances permit, with a separate complaint investigation record (3.2.3). Section 3.2.5 requires harassment-policy training in new employee orientation. The outcome category is a provisional learning judgment, not an investigation finding.",
   "application": "Within your own role, bring concerns to the Executive Director rather than assuming that you must investigate them yourself. Explain that the policy calls for confidentiality as circumstances permit, not absolute secrecy. Report retaliation concerns and do not require a colleague to confront the person involved before using the complaint procedure. Follow the school's actual process without equating a report with a finding.",
-  "reflection": "If a colleague asked you to keep a concern secret, what would you say about confidentiality, and how would you identify the next step within your own role?"
+  "reflection": "If a colleague asked you to keep a concern secret, what would you say about confidentiality, and how would you identify the next step within your own role?",
+  "thirdTitle": "DECISION POINT 3 — Hear Daniel’s Side of the Story",
+  "third": {
+    "paras": [
+      "You meet privately with Daniel to hear his account within the complaint review. You explain the concern using only the details needed for him to respond and make clear that no finding has been made.",
+      "Daniel says, “I did make comments on more than one occasion. I thought I was joking, but I can see that Elena was uncomfortable. I did not mean to upset her. I will stop. A colleague was there for one of the conversations.” His stated intent does not settle the effect of the comments or whether they violated policy.",
+      "You need to decide how to question Daniel, check the accounts, and reach a fair conclusion. This conversation and the follow-up evidence below are hypothetical additions to the learning scenario."
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Ask Daniel for the exact comments, dates, context, and possible witnesses. Record his account, check relevant evidence discreetly, and assess it alongside Elena’s account before deciding.",
+        "consequence": "Daniel describes the occasions and identifies the colleague. You record his responses and check the relevant accounts privately. The follow-up review confirms that repeated comments occurred and were unwelcome to Elena; Daniel acknowledges making them and agrees to stop. The material presented in this scenario does not establish the exact content or all facts needed for a definitive harassment-policy finding. You distinguish the supported conduct concern from that unestablished finding, explain expectations to both employees separately, and arrange follow-up without requiring Elena to confront Daniel.",
+        "strength": "You heard Daniel fairly, checked his account rather than simply accepting it, and separated supported facts from a policy finding.",
+        "improvement": "Record the basis and limits of the conclusion, retain the complaint investigation record separately, and check for recurrence or retaliation. Apply responsive action appropriate to the established facts; do not assume a disciplinary penalty.",
+        "policyAlignment": "A discreet, thorough review supports 3.2.2. Qualified confidentiality and separate complaint records support 3.2.3; retaliation protections continue under 3.2.1.",
+        "conclusionKind": "evidence-limited",
+        "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established."
+      },
+      {
+        "id": "B",
+        "text": "Accept Daniel’s explanation that he was joking, tell Elena it was a misunderstanding, and close the complaint without checking the details or witness.",
+        "consequence": "Daniel is relieved that you accept his intent as the answer. Elena’s account and the possible witness have not been checked against his explanation. Calling it a misunderstanding discounts the reported impact, and the complaint is closed without a supported assessment of the conduct.",
+        "strength": "You gave Daniel an opportunity to explain his perspective.",
+        "improvement": "Intent alone cannot decide the complaint. Reopen the review, check specific comments and relevant evidence, and hear both employees without dismissing either account.",
+        "policyAlignment": "Hearing one explanation does not complete the discreet, thorough investigation described in 3.2.2. Closing without checking the concern leaves the responsive handling in 3.2.3 incomplete.",
+        "conclusionKind": "premature-dismissal",
+        "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up."
+      },
+      {
+        "id": "C",
+        "text": "Treat Daniel’s admission that he made comments as proof of harassment and announce disciplinary action before checking the content, context, or other evidence.",
+        "consequence": "Daniel says that admitting comments is not the same as agreeing that he violated the harassment policy. You have not checked the exact content, context, or witness account. Announcing discipline turns an incomplete review into a finding and risks unfair treatment while leaving the underlying facts insufficiently assessed.",
+        "strength": "You recognized that repeated comments and Elena’s discomfort deserve attention.",
+        "improvement": "Do not equate an admission of comments with proof of harassment. Check the evidence, assess the applicable policy, and separate an allegation, established conduct, a policy finding, and any responsive action.",
+        "policyAlignment": "A finding before thorough investigation does not support 3.2.2. Under 3.2.3, responsive action should fit the circumstances, and findings and disciplinary records depend on an established violation—not an allegation alone.",
+        "conclusionKind": "premature-finding",
+        "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections."
+      }
+    ]
+  },
+  "thirdContexts": {
+    "A": {
+      "A": "You now arrange a private conversation with Daniel as the next step in reviewing the concern. You still need to address the communication and confidentiality effects of your earlier choices.",
+      "B": "Your earlier choices have left the review incomplete. You now take responsibility for arranging a private conversation with Daniel; this change of direction does not erase the earlier delay or disclosure.",
+      "C": "Your earlier choices have left the review incomplete. You now take responsibility for arranging a private conversation with Daniel; this change of direction does not erase the earlier delay or disclosure."
+    },
+    "B": {
+      "A": "You have already heard an initial account from Daniel. This is a follow-up conversation to clarify specific details and check his account within a coordinated review, not a first interview.",
+      "B": "You now arrange a private conversation with Daniel as the next step in reviewing the concern. You still need to address the communication and confidentiality effects of your earlier choices.",
+      "C": "You now arrange a private conversation with Daniel as the next step in reviewing the concern. You still need to address the communication and confidentiality effects of your earlier choices."
+    },
+    "C": {
+      "A": "Daniel has already responded in the group email. You now move the conversation out of that thread and into a private review; the earlier disclosure cannot be undone.",
+      "B": "You now arrange a private conversation with Daniel as the next step in reviewing the concern. You still need to address the communication and confidentiality effects of your earlier choices.",
+      "C": "Your earlier choices have left the review incomplete. You now take responsibility for arranging a private conversation with Daniel; this change of direction does not erase the earlier delay or disclosure."
+    }
+  },
+  "finalEndings": {
+    "A": {
+      "A": {
+        "A": {
+          "category": "Partially effective approach",
+          "ending": "You corrected an initial secrecy promise and began a discreet review, although the earlier delay and broken assurance affected Elena’s trust. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up. This improvement does not erase the effects of your earlier choices.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You corrected an initial secrecy promise and began a discreet review, although the earlier delay and broken assurance affected Elena’s trust. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You corrected an initial secrecy promise and began a discreet review, although the earlier delay and broken assurance affected Elena’s trust. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      },
+      "B": {
+        "A": {
+          "category": "Partially effective approach",
+          "ending": "You promised secrecy and then placed responsibility on Elena to confront Daniel, leaving the concern without responsible follow-through. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up. This improvement does not erase the effects of your earlier choices.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You promised secrecy and then placed responsibility on Elena to confront Daniel, leaving the concern without responsible follow-through. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You promised secrecy and then placed responsibility on Elena to confront Daniel, leaving the concern without responsible follow-through. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      },
+      "C": {
+        "A": {
+          "category": "Partially effective approach",
+          "ending": "You preserved an absolute secrecy promise and repeatedly deferred action, weakening trust and accountability. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up. This improvement does not erase the effects of your earlier choices.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You preserved an absolute secrecy promise and repeatedly deferred action, weakening trust and accountability. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You preserved an absolute secrecy promise and repeatedly deferred action, weakening trust and accountability. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      }
+    },
+    "B": {
+      "A": {
+        "A": {
+          "category": "Partially effective approach",
+          "ending": "You recorded Elena’s account and heard Daniel initially, but left gaps in coordination and communication about disclosure. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up. This improvement does not erase the effects of your earlier choices.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You recorded Elena’s account and heard Daniel initially, but left gaps in coordination and communication about disclosure. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You recorded Elena’s account and heard Daniel initially, but left gaps in coordination and communication about disclosure. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      },
+      "B": {
+        "A": {
+          "category": "Partially effective approach",
+          "ending": "You made a useful record and discussed retaliation, but then postponed review until another incident. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up. This improvement does not erase the effects of your earlier choices.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You made a useful record and discussed retaliation, but then postponed review until another incident. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You made a useful record and discussed retaliation, but then postponed review until another incident. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      },
+      "C": {
+        "A": {
+          "category": "Effective approach",
+          "ending": "You recorded the concern neutrally, explained privacy limits, and moved it into a discreet review with attention to both employees. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You recorded the concern neutrally, explained privacy limits, and moved it into a discreet review with attention to both employees. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You recorded the concern neutrally, explained privacy limits, and moved it into a discreet review with attention to both employees. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      }
+    },
+    "C": {
+      "A": {
+        "A": {
+          "category": "Partially effective approach",
+          "ending": "You shared the concern broadly and then widened that disclosure by adding Daniel to the group thread. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up. This improvement does not erase the effects of your earlier choices.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You shared the concern broadly and then widened that disclosure by adding Daniel to the group thread. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You shared the concern broadly and then widened that disclosure by adding Daniel to the group thread. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      },
+      "B": {
+        "A": {
+          "category": "Partially effective approach",
+          "ending": "You acknowledged a broad disclosure and redirected the concern into a discreet review, although the original privacy harm still requires attention. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up. This improvement does not erase the effects of your earlier choices.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You acknowledged a broad disclosure and redirected the concern into a discreet review, although the original privacy harm still requires attention. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You acknowledged a broad disclosure and redirected the concern into a discreet review, although the original privacy harm still requires attention. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      },
+      "C": {
+        "A": {
+          "category": "Partially effective approach",
+          "ending": "You shared the concern broadly and waited for an unconfirmed handoff, leaving responsibility unclear. Your conversation with Daniel and evidence checks now support a limited conduct conclusion, clear expectations, and follow-up. This improvement does not erase the effects of your earlier choices.",
+          "conclusion": "The review supports a conclusion that repeated, unwelcome comments occurred and must stop. The facts supplied here do not justify a definitive finding of harassment or a specified disciplinary penalty. Document the established facts and that limitation, communicate clear conduct and anti-retaliation expectations separately to Elena and Daniel, take responsive action appropriate to the evidence under the school’s process, and follow up for recurrence or retaliation. Do not label Elena’s concern unfounded merely because a harassment finding is not established.",
+          "conclusionKind": "evidence-limited"
+        },
+        "B": {
+          "category": "Ineffective approach",
+          "ending": "You shared the concern broadly and waited for an unconfirmed handoff, leaving responsibility unclear. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your dismissal is not supported by a thorough review. The appropriate conclusion is that the complaint has not been adequately assessed—not that Elena misunderstood or that no harassment occurred. Reopen the review, verify the accounts and relevant evidence, document what can and cannot be established, and determine appropriate responsive action. Maintain retaliation protections and follow-up.",
+          "conclusionKind": "premature-dismissal"
+        },
+        "C": {
+          "category": "Ineffective approach",
+          "ending": "You shared the concern broadly and waited for an unconfirmed handoff, leaving responsibility unclear. Your final decision prevents a fair, supported conclusion; the complaint needs a corrected review.",
+          "conclusion": "Your harassment finding and disciplinary decision are premature. The appropriate conclusion is that Daniel’s admission supports further assessment of the comments, but does not alone establish a harassment-policy violation. Correct the unsupported conclusion, complete a fair review of both accounts and relevant evidence, document the supported findings, and then determine responsive action appropriate to those findings. Continue confidentiality and retaliation protections.",
+          "conclusionKind": "premature-finding"
+        }
+      }
+    }
+  }
 }
