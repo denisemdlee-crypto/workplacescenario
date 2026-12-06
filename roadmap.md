@@ -11,3 +11,4 @@
 
 - [x] Add a third decision with Daniel’s account and conclusions reflecting all three decisions.
 - [x] Verify all 27 paths, portraits, restart, and mobile readability.
+- [x] Add and verify Print / Save as PDF for completed choices and debrief feedback.

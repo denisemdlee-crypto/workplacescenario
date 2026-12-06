@@ -35,3 +35,4 @@ use the editor.
 - Derive character portraits from scenario state in a separate presentation mapping and reference CDN asset pointers; images must not alter narrative data or navigation.
 
 - Store third-decision context and three-choice combined conclusions in scenario JSON, keyed by all retained decisions; this prevents the final choice from erasing earlier path feedback.
+- Print the completed debrief directly with a scoped print stylesheet and browser print dialog; this keeps exported decisions and conclusions identical to the learner's current path without duplicating narrative data.

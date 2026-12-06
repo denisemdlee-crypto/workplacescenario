@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useReducer, useRef } from "react";
+import { Printer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { choiceIds, getEnding, getFinalEnding, getFirst, getThird, initialState, scenario, scenarioReducer, type ChoiceId } from "@/lib/scenario";
 import { getPortraitId, portraits } from "@/lib/scenario-portraits";
@@ -44,8 +45,13 @@ function Index() {
   const portrait = portraitId ? portraits[portraitId] : null;
 
   return (
-    <main className="min-h-screen bg-background px-5 py-12 sm:py-20">
-      <div className="mx-auto max-w-2xl space-y-6 break-words text-lg leading-relaxed text-foreground">
+    <main data-scenario-summary={state.phase === "debrief" ? "true" : undefined} className="min-h-screen bg-background px-5 py-12 sm:py-20">
+      <div className="scenario-content mx-auto max-w-2xl space-y-6 break-words text-lg leading-relaxed text-foreground">
+        {state.phase === "debrief" && <header className="scenario-print-header hidden">
+          <h2 className="text-2xl font-semibold">{scenario.title}</h2>
+          <p>{scenario.organization}</p>
+          <p>{scenario.notice}</p>
+        </header>}
         <h1 ref={headingRef} tabIndex={-1} className={`${state.phase === "opening" ? "text-3xl" : "text-2xl"} font-semibold text-primary focus:outline-none`}>{heading}</h1>
         {portrait && <img src={portrait.src} alt={portrait.alt} width={1152} height={768} className="mx-auto aspect-[3/2] w-full max-w-sm rounded-md object-contain" />}
         {state.phase === "opening" ? (
@@ -63,6 +69,11 @@ function Index() {
           </>
         ) : state.phase === "debrief" && first && ending && third && finalEnding ? (
           <>
+            <div className="scenario-print-controls">
+              <Button className="h-auto whitespace-normal px-6 py-3 text-lg" onClick={() => window.print()}>
+                <Printer aria-hidden="true" />Print / Save as PDF
+              </Button>
+            </div>
             <p className="font-semibold text-primary">{finalEnding.category} — provisional</p>
             <p>{finalEnding.ending}</p>
             <h2 className="text-xl font-semibold text-primary">Conclusion and next steps</h2>
@@ -110,7 +121,7 @@ function Index() {
             )}
           </>
         )}
-        {state.phase !== "opening" && <div><Button variant={state.phase === "debrief" ? "default" : "ghost"} className="h-auto whitespace-normal px-6 py-3 text-lg" onClick={() => dispatch({ type: "restart" })}>Start over</Button></div>}
+        {state.phase !== "opening" && <div className="scenario-print-controls"><Button variant={state.phase === "debrief" ? "default" : "ghost"} className="h-auto whitespace-normal px-6 py-3 text-lg" onClick={() => dispatch({ type: "restart" })}>Start over</Button></div>}
       </div>
     </main>
   );

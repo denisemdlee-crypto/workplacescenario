@@ -153,3 +153,57 @@
     color: var(--color-foreground);
   }
 }
+
+@media print {
+  @page {
+    size: auto;
+    margin: 15mm;
+  }
+
+  body:has(main[data-scenario-summary="true"]) {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.15 0 0);
+    --primary: oklch(0.15 0 0);
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  main[data-scenario-summary="true"] {
+    min-height: 0;
+    padding: 0;
+  }
+
+  main[data-scenario-summary="true"] .scenario-content {
+    max-width: none;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  main[data-scenario-summary="true"] .scenario-content > * {
+    margin-block-start: 10pt;
+  }
+
+  main[data-scenario-summary="true"] .scenario-print-header {
+    display: block;
+    margin-block-start: 0;
+  }
+
+  main[data-scenario-summary="true"] .scenario-print-header p {
+    margin-block-start: 6pt;
+  }
+
+  main[data-scenario-summary="true"] .scenario-print-controls {
+    display: none;
+  }
+
+  main[data-scenario-summary="true"] h1,
+  main[data-scenario-summary="true"] h2 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  main[data-scenario-summary="true"] p {
+    orphans: 3;
+    widows: 3;
+  }
+}
